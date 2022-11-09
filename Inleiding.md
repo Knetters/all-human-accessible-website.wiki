@@ -37,7 +37,7 @@ Wanneer de gebruiker op een nieuw item klikt verdwijnt het huidige item en wordt
 
 Dit is het eindresultaat geworden:
 
-![image](https://user-images.githubusercontent.com/60781257/200788369-a03303c8-ebcb-426e-9a5b-7a3702a7c771.png)
+![image](https://user-images.githubusercontent.com/60781257/200790937-0bceee8b-7ac5-4b58-92d7-07400118bfb9.png)
 
 Terugkomend op het toegang baar maken van de website. Er waren een hoop knoppen en fouten in de hiërarchie, er ontbraken alt tags en het contrast was niet optimaal. Dit hebben we allemaal snel opgelost en nu hebben we een score van 97! Waarom niet 100? We hebben gekozen voor donkergrijze tekst als kleine labels. Omdat het geen AAA keuring heeft krijgen we minpunten. Ik vind het lastig om hier iets mee te doen want het was een ontwerpkeuze.
 
