@@ -1,4 +1,4 @@
-Hallo, in dit wiki document ga ik vertellen hoe ik mijn website toegankelijk heb gemaakt. Ik bouw verder op de website van sprint drie. Ik heb een lighthouse test uitgevoerd en dit was het resultaat:
+Hallo, in dit wiki document ga ik vertellen hoe ik mijn website toegankelijk en responsive heb gemaakt. Ik bouw verder op de website van sprint drie. Ik heb een lighthouse test uitgevoerd en dit was het resultaat:
 
 ![image](https://user-images.githubusercontent.com/60781257/200780364-5275b32c-47e8-4cc3-afdf-cb88e5b15a2c.png)
 
